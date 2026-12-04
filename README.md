@@ -9,8 +9,8 @@ A collection of practical experiments where Python meets AI. Each project is run
 | Project | What it does |
 |---|---|
 | 💰 [**Global Wealth Dashboard**](https://github.com/nikhileshmd93/echoes-of-ai/tree/mainline/projects/global-wealth-dashboard) | A private, local-first net-worth tracker for US + India investors. Upload your Fidelity and MF Central / CDSL statements and the dashboard builds itself. Optional AI chat for questions and approved edits |
-| 🧪 [**AI SDET Chatbot**](https://github.com/nikhileshmd93/echoes-of-ai/tree/mainline/projects/ai_sdet_chatbot) | An offline assistant for test engineers: local LLaMA 3, memory of past answers, and one-message triggers for GitHub Actions |
-| 🎬 [**Side Gig: Daily Quote Videos**](https://github.com/nikhileshmd93/echoes-of-ai/tree/mainline/projects/side_gig) | Auto-generated motivational shorts on a daily schedule |
+| 🧪 [**AI SDET Chatbot**](https://github.com/nikhileshmd93/echoes-of-ai/tree/mainline/projects/ai_sdet_chatbot) | An offline assistant for test engineers: local LLaMA 3, memory of past answers, and one-message triggers for your GitHub Actions workflows |
+| 🎬 [**Side Gig: Daily Quote Videos**](https://github.com/nikhileshmd93/echoes-of-ai/tree/mainline/projects/side_gig) | Generates a motivational short from a CSV of quotes, using your own music and background |
 
 **Try the wealth dashboard in about a minute:**
 
@@ -26,6 +26,6 @@ cd echoes-of-ai/projects/global-wealth-dashboard && ./run.sh
 ![React](https://img.shields.io/badge/-React-20232A?logo=react&logoColor=61DAFB&style=flat)
 ![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?logo=typescript&logoColor=white&style=flat)
 ![SQLite](https://img.shields.io/badge/-SQLite-003B57?logo=sqlite&logoColor=white&style=flat)
-![GitHub Actions](https://img.shields.io/badge/-GitHub%20Actions-2088FF?logo=githubactions&logoColor=white&style=flat)
+
 
 Issues and ideas on any project are welcome.
