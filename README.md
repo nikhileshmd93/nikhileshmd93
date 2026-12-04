@@ -9,7 +9,7 @@ A collection of practical experiments where Python meets AI. Each project is run
 | Project | What it does |
 |---|---|
 | 💰 [**Global Wealth Dashboard**](https://github.com/nikhileshmd93/echoes-of-ai/tree/mainline/projects/global-wealth-dashboard) | A private, local-first net-worth tracker for US + India investors. Upload your Fidelity and MF Central / CDSL statements and the dashboard builds itself. Optional AI chat for questions and approved edits |
-| 🎬 [**Side Gig: Daily Quote Videos**](https://github.com/nikhileshmd93/echoes-of-ai/tree/mainline/projects/side_gig) | Generates a motivational short from a CSV of quotes, using your own music and background |
+| 🎬 [**Daily Quote Videos**](https://github.com/nikhileshmd93/echoes-of-ai/tree/mainline/projects/daily-quote-videos) | Generates a motivational short from a CSV of quotes, using your own music and background |
 
 **Try the wealth dashboard in about a minute:**
 
